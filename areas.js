@@ -21,7 +21,6 @@ export const AREA = Object.fromEntries(AREAS.map(a => [a.id, a]));
 export const BUILDINGS = {
   workshop: {kind: 'page', page: 'about', label: "James's workshop"},
   spinebound: {kind: 'page', page: 'venture/spinebound', label: 'Spinebound Books'},
-  'hollow-harbor': {kind: 'page', page: 'venture/hollow-harbor', label: 'Hollow Harbor Press'},
   contact: {kind: 'page', page: 'contact', label: "Let's talk"},
   websites: {kind: 'area', area: 'websites', label: 'Websites & Client Work'},
   code: {kind: 'area', area: 'code', label: 'Code & Apps'},
