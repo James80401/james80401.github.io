@@ -76,14 +76,14 @@ function workPage() {
     const proof = p.media.find(m => m.kind === 'screenshot') || p.media[0];
     return `<article class="featured-proof"><button class="featured-image" data-route="area/${area}/${id}" aria-label="Inspect ${esc(p.title)} screenshots">${img(proof, `${p.title}: ${proof.caption || 'captured project screen'}`)}</button><div class="featured-copy"><span class="eyebrow">${esc(label)}</span><h3>${esc(p.title)}</h3><p>${esc(description)}</p><button data-route="area/${area}/${id}">Inspect this project ↗</button></div></article>`;
   }).join('');
-  return heading('THE RIVERFRONT ROW / EVERYTHING IN ONE PLACE', 'Built with purpose.<br><em>And a point of view.</em>', 'Five buildings of work, two businesses of my own, and the workshop where it all starts. Pick a building, or read straight through.') +
+  return heading('THE RIVERFRONT ROW / EVERYTHING IN ONE PLACE', 'Built with purpose.<br><em>And a point of view.</em>', 'Four buildings of work, two businesses of my own, and the workshop where it all starts. Pick a building, or read straight through.') +
     `<section class="featured-section" aria-label="Selected work with evidence"><div class="featured-intro"><span class="eyebrow">START WITH THE EVIDENCE</span><p>Three projects with work you can inspect now.</p></div><div class="featured-grid">${featured}</div></section>` +
     `<div class="work-index">${rows}</div><span class="eyebrow">OWN VENTURES</span><div class="direct-links">${ventures}</div>` + footer;
 }
 
 function simplePage() {
   const total = AREAS.reduce((s, a) => s + count(a.id), 0);
-  return heading('INDEPENDENT DEVELOPMENT / RICHMOND, VA', 'James Shields.<br><em>Everything, no driving.</em>', `The full portfolio as a plain list: ${total} projects across five areas, plus two businesses of my own.`) +
+  return heading('INDEPENDENT DEVELOPMENT / RICHMOND, VA', 'James Shields.<br><em>Everything, no driving.</em>', `The full portfolio as a plain list: ${total} projects across four areas, plus two businesses of my own.`) +
     AREAS.map(a => `<section class="simple-area"><h3><button data-route="area/${a.id}">${esc(a.name)} <span>${count(a.id)}</span></button></h3><ul>${(PROJECTS[a.id] || []).map(p => `<li><button data-route="area/${a.id}/${esc(p.id)}"><strong>${esc(p.title)}</strong><span>${esc(p.tagline)}</span>${statusChip(p.status)}</button></li>`).join('')}</ul></section>`).join('') +
     `<section class="simple-area"><h3>Own ventures</h3><ul>${Object.entries(VENTURES).map(([id, v]) => `<li><button data-route="venture/${id}"><strong>${esc(v.title)}</strong><span>${esc(v.tagline)}</span>${statusChip(v.status)}</button></li>`).join('')}</ul></section>` +
     `<div class="direct-links">${[['services', 'What I can help with'], ['about', 'A little about James'], ['contact', 'Discuss a project']].map(([id, t], i) => `<button data-route="${id}"><span>0${i + 1}</span>${t}<span>↗</span></button>`).join('')}</div>` + footer;

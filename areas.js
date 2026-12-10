@@ -7,9 +7,6 @@ export const AREAS = [
   {id: 'code', name: 'Code & Apps', short: 'Code & Apps', theme: 'shop', accent: '#3f7c96',
     kicker: 'THE MACHINE SHOP / SOFTWARE', h2: 'Code & Apps.<br><em>Tools that do a job.</em>',
     lead: 'Web applications, platforms and tools. Some are running, some are still on the bench.'},
-  {id: 'writing', name: 'Writing', short: 'Writing', theme: 'reading', accent: '#7a4a2c',
-    kicker: 'THE READING ROOM / BOOKS', h2: 'Writing.<br><em>Stories, finished and underway.</em>',
-    lead: 'Novels, novellas, picture books and story worlds, from full drafts to living outlines.'},
   {id: 'games', name: 'Games', short: 'Games', theme: 'arcade', accent: '#b8862f',
     kicker: 'THE ARCADE / GAMES IN DEVELOPMENT', h2: 'Games.<br><em>Systems you can play.</em>',
     lead: 'Strategy, management and action games across Godot, Unreal, Unity and the browser, from first prototypes to playable builds.'},
@@ -28,7 +25,6 @@ export const BUILDINGS = {
   contact: {kind: 'page', page: 'contact', label: "Let's talk"},
   websites: {kind: 'area', area: 'websites', label: 'Websites & Client Work'},
   code: {kind: 'area', area: 'code', label: 'Code & Apps'},
-  writing: {kind: 'area', area: 'writing', label: 'Writing'},
   games: {kind: 'area', area: 'games', label: 'Games'},
   automation: {kind: 'area', area: 'automation', label: 'Automation & AI'},
 };

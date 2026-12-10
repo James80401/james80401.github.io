@@ -75,17 +75,6 @@
    ]
   },
   {
-   "id": "writing",
-   "label": "Writing",
-   "x": -15.6,
-   "z": -0.3,
-   "sign": [
-    -15.6,
-    -2.3,
-    6.5
-   ]
-  },
-  {
    "id": "games",
    "label": "Games",
    "x": 16.4,
